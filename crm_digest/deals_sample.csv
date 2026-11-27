@@ -1,0 +1,29 @@
+id,company,stage,value,owner,created,last_activity,status,closed
+D-1001,Alder & Finch,Lead,6500,Daniel,2026-10-16,2026-11-26,open,
+D-1002,Brightwave Labs,Qualified,1200,Olena,2026-11-14,2026-11-27,open,
+D-1003,Cobalt Logistics,Lead,2500,Marek,2026-10-02,2026-11-05,open,
+D-1004,Dune Bakery,Qualified,1200,Olena,2026-11-19,2026-11-19,open,
+D-1005,Elm Street Dental,Qualified,1200,Daniel,2026-09-14,2026-11-27,open,
+D-1006,Fjord Outdoor,Lost,2500,Daniel,2026-11-09,2026-11-15,lost,2026-11-15
+D-1007,Greenleaf Café,Qualified,15000,Daniel,2026-10-18,2026-11-26,open,
+D-1008,Harbor Legal,Lead,4000,Daniel,2026-09-14,2026-11-05,open,
+D-1009,Iris Florist,Qualified,9000,Daniel,2026-11-18,2026-11-18,open,
+D-1010,Juniper Fitness,Negotiation,4000,Marek,2026-09-19,2026-10-28,open,
+D-1011,Kite Travel,Lost,2500,Olena,2026-10-11,2026-11-27,lost,2026-11-27
+D-1012,Lumen Optics,Negotiation,9000,Daniel,2026-11-16,2026-11-19,open,
+D-1013,Maple Realty,Lost,1200,Daniel,2026-09-30,2026-10-10,lost,2026-10-10
+D-1014,Nimbus Cloud,Won,4000,Marek,2026-10-04,2026-10-16,won,2026-10-16
+D-1015,Orchard Foods,Won,15000,Daniel,2026-10-04,2026-10-11,won,2026-10-11
+D-1016,Pinecone Toys,Proposal,4000,Daniel,2026-09-14,2026-11-19,open,
+D-1017,Quartz Interiors,Lead,6500,Marek,2026-09-24,2026-11-26,open,
+D-1018,Ridge Cycling,Lead,1200,Daniel,2026-09-27,2026-11-22,open,
+D-1019,Solace Spa,Proposal,6500,Daniel,2026-09-14,2026-11-15,open,
+D-1020,Tidal Marine,Won,6500,Olena,2026-10-13,2026-11-07,won,2026-11-07
+D-1021,Umber Studio,Proposal,2500,Daniel,2026-11-12,2026-11-25,open,
+D-1022,Vale Pharmacy,Lead,6500,Marek,2026-10-26,2026-11-25,open,
+D-1023,Willow Books,Negotiation,2500,Marek,2026-10-06,2026-11-05,open,
+D-1024,Yarrow Garden,Negotiation,15000,Olena,2026-10-04,2026-11-24,open,
+D-1025,Zephyr Air,Won,2500,Olena,2026-11-16,2026-11-22,won,2026-11-22
+D-1026,Bluebird Print,Proposal,2500,Olena,2026-09-25,2026-11-22,open,
+D-1027,Crest Tutoring,Proposal,4000,Daniel,2026-11-08,2026-11-25,open,
+D-1028,Delta Plumbing,Lead,15000,Daniel,2026-09-22,2026-11-11,open,
